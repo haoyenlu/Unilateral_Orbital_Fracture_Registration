@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "isolated_bundle_execution": true,
+  "registration": "One real case, bidirectional HU rigid+nonrigid, full100/50 iterations,96crop",
+  "features": "Whole field,orbit and P99 conditional region",
+  "visualizations": "Magnitude,Jacobian,vectors,grid,CT and outside-mask galleries",
+  "individual_field_images": 18,
+  "grid_images": 3,
+  "python": "3.10.11"
+}

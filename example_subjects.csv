@@ -1,0 +1,2 @@
+patient_id,image_path,mask_path,fracture_side,enophthalmos
+EXAMPLE001,images/subject_0000.nii.gz,masks/subject.nii.gz,left,0
